@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Real Black Friday 2026 Deals, Checked</title>
+<meta name="description" content="36 real Black Friday and Cyber Monday 2026 deals, each checked at its store on 27 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="eyebrow">BLACK FRIDAY · CYBER MONDAY 2026</p>
+    <h1>DealHound</h1>
+    <p class="tagline">Real deals, checked at the store — with an honest verdict on each one.</p>
+    <p class="checked-note">Every price below was read at its store or in the deals source named on the card, and checked <strong id="checked-at"></strong>. Prices move fast — confirm at checkout.</p>
+  </div>
+</header>
+
+<section class="stats wrap" aria-label="Deal stats">
+  <div class="stat"><span class="num" id="stat-deals">–</span><span class="lbl">deals checked</span></div>
+  <div class="stat"><span class="num" id="stat-avg">–</span><span class="lbl">average discount</span></div>
+  <div class="stat"><span class="num" id="stat-best">–</span><span class="lbl">best discount</span></div>
+  <div class="stat"><span class="num" id="stat-stores">–</span><span class="lbl">stores covered</span></div>
+  <div class="stat"><span class="num" id="stat-lows">–</span><span class="lbl">new lows</span></div>
+</section>
+
+<section class="controls wrap" aria-label="Search and filters">
+  <input id="search" type="search" placeholder="Search deals — try “airpods”, “TV”, “lego”…"
+    aria-label="Search deals">
+  <div class="filter-row">
+    <div class="chips" id="filter-category" aria-label="Filter by category"></div>
+  </div>
+  <div class="filter-row selects">
+    <label>Store
+      <select id="filter-store" aria-label="Filter by store">
+        <option value="all">All stores</option>
+      </select>
+    </label>
+    <label>Min. discount
+      <select id="filter-discount" aria-label="Filter by minimum discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% or more</option>
+        <option value="30">30% or more</option>
+        <option value="40">40% or more</option>
+        <option value="50">50% or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort-by" aria-label="Sort deals">
+        <option value="discount">Biggest discount</option>
+        <option value="verdict">Best verdict first</option>
+        <option value="price-low">Lowest price</option>
+        <option value="price-high">Highest price</option>
+      </select>
+    </label>
+    <button id="clear-filters" type="button">Clear all</button>
+  </div>
+</section>
+
+<main class="wrap">
+  <p class="result-line"><span id="result-count"></span> · click a card for the source and the verdict</p>
+  <div class="deal-list" id="deal-list"></div>
+</main>
+
+<section class="method wrap">
+  <h2>How a deal earns its verdict</h2>
+  <ul>
+    <li><span class="signal signal-new-low">NEW LOW</span> — the lowest price reported anywhere for this item this year.</li>
+    <li><span class="signal signal-strong">STRONG DEAL</span> — a big genuine cut against the usual price.</li>
+    <li><span class="signal signal-routine">ROUTINE</span> — a real discount, but small or one the item sees often.</li>
+  </ul>
+  <p>Each card names where its price was read. Nothing here is a guess: a deal whose price could not be verified was left out. Streaming deals are priced per month for 12 months.</p>
+</section>
+
+<footer class="wrap">
+  <p>DealHound — an independent deal finder. Not affiliated with any store named here. Prices as checked <span id="checked-at-foot"></span>; always confirm at checkout.</p>
+</footer>
+
+<div id="detail-root"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
